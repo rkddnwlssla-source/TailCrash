@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5188135563026541889
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5188135563026541951}
+  - component: {fileID: 5188135563026541948}
+  m_Layer: 0
+  m_Name: SceneController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5188135563026541951
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5188135563026541889}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 960, y: 540, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5188135563026541948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5188135563026541889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eeed71ec39d416c4f8ab02048ab2d37a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Scenename: 
+  Scenenum: 0
+  player: {fileID: 0}
+  gameManager: {fileID: 0}
+  tx1: {fileID: 7490796926594384551, guid: 5700917164c150246877aac7d27b2c39, type: 3}
+  tx2: {fileID: 6226187497625231029, guid: f506abb0abdc444458da02085049f0c1, type: 3}
+  tx3: {fileID: 713812245205099234, guid: e5732d30352c1f14dad64360ac84fd81, type: 3}
+  tx4: {fileID: 5654989019437706957, guid: 5e69d66093a1c1b48a85c6a95c6b381c, type: 3}
+  tx5: {fileID: 6557703394373221108, guid: 5153fdd8c2d81274f800bfc3f23fa967, type: 3}
+  tx6: {fileID: 2859932030407397109, guid: 4cbeb7d5f8dbf1142b23dc9aba6bdb7b, type: 3}
+  tx7: {fileID: 2060130802657981813, guid: 42cdb7bd1707276498abcd2c3b48e211, type: 3}
+  tx8: {fileID: 3811465335774421704, guid: 48fc91555dc2b0944b8885309ecd8e57, type: 3}
+  tx9: {fileID: 5803548299738336770, guid: f65c46e3d1f6fb4459d347a28e9c4e12, type: 3}
+  panel1: {fileID: 6057721964302358970, guid: a7c7fea69648cda4fbbd1beb3addb42b, type: 3}
+  panel2: {fileID: 8324011887364081145, guid: 4bf4ec07a982d9e48add843bad347283, type: 3}
+  panel3: {fileID: 9097794831969856617, guid: b205f48c59643074c8c593b115f649c2, type: 3}
+  panel4: {fileID: 6558468408157537876, guid: ecf810739a42f9f40845b648991f6c73, type: 3}
+  panel5: {fileID: 1654725373474700351, guid: af1b094d7acb9c44cb857cc1a408a8e7, type: 3}
+  panel6: {fileID: 8964938877747557559, guid: e8c5ec84c3172f648b6597a28821c82b, type: 3}
+  isClear: 0

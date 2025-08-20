@@ -1,0 +1,484 @@
+fileFormatVersion: 2
+guid: 41adc81612fa5084c9c1e52773afc46b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 3685, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: 0
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c2266ba242ca554b96d9425bf9c22b8
+      internalID: -1045427843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_1
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e7702dff143a3479e1c25c81e0b204
+      internalID: 380805649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff320038d7440b4fb3169c911100317
+      internalID: -2080391442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_3
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4015f7fc13250d4da086abde06abdcc
+      internalID: -1771844767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_4
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057648b8e13f1e54b9f93facb3374567
+      internalID: 1451659506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_5
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233d8aeb603ffcf4c9eb889864a4dc6d
+      internalID: -1870490938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_6
+      rect:
+        serializedVersion: 2
+        x: 2448
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9ec5c3d8e3ad114cba823ce10efdfa9
+      internalID: 491159715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_7
+      rect:
+        serializedVersion: 2
+        x: 2856
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d10175635e34c046933c28556d91f4a
+      internalID: 882729107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_8
+      rect:
+        serializedVersion: 2
+        x: 3264
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50785db44081df24390acde8d1315d81
+      internalID: -1136487945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boom-Sheet-Sheet-Sheet-export_9
+      rect:
+        serializedVersion: 2
+        x: 3672
+        y: 0
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3524a1622350de549ad39989f07f0699
+      internalID: -241326905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline:
+    - - {x: 1207.2655, y: -117.70202}
+      - {x: 1221.2108, y: -65.833336}
+      - {x: 1221.2108, y: 55.858585}
+      - {x: 1219.2186, y: 61.843433}
+      - {x: 1135.5468, y: 163.58586}
+      - {x: 1105.664, y: 181.5404}
+      - {x: 978.164, y: 181.5404}
+      - {x: 848.6718, y: 131.66667}
+      - {x: 840.70306, y: 111.71717}
+      - {x: 840.70306, y: -109.72222}
+      - {x: 896.4843, y: -197.5}
+      - {x: 1125.5858, y: -197.5}
+      - {x: 1171.4061, y: -177.5505}
+      - {x: 1145.5077, y: -141.64142}
+      - {x: 1141.5233, y: -137.65152}
+      - {x: 1155.4686, y: -147.62627}
+    - - {x: 1642, y: 13.5}
+      - {x: 1653.5155, y: -109.72222}
+      - {x: 1681.4061, y: -139.64647}
+      - {x: 1695.3514, y: -137.65152}
+      - {x: 1697.3436, y: -169.57071}
+      - {x: 1701.328, y: -173.56061}
+      - {x: 1739.1796, y: -197.5}
+      - {x: 1962.3046, y: -197.5}
+      - {x: 1978.2421, y: -181.5404}
+      - {x: 1970.2733, y: -161.59091}
+      - {x: 1964.2968, y: -153.61111}
+      - {x: 2002.1483, y: -157.60101}
+      - {x: 2039.9999, y: -141.64142}
+      - {x: 2026, y: 167.5}
+      - {x: 1994.1796, y: 197.5}
+      - {x: 1787, y: 197.5}
+      - {x: 1685, y: 179.5}
+      - {x: 1642, y: 13.5}
+      - {x: 1653, y: 103.5}
+      - {x: 1608, y: 152.5}
+      - {x: 1499, y: 196.5}
+      - {x: 1265, y: 175.5}
+      - {x: 1238, y: 0.5}
+      - {x: 1266, y: -162.5}
+      - {x: 1302, y: -166.5}
+      - {x: 1577.8124, y: -197.5}
+      - {x: 1613.6718, y: -127.676765}
+      - {x: 1627.6171, y: -77.80303}
+      - {x: 1627.6171, y: -69.823235}
+    - - {x: 1808.9061, y: -189.5202}
+      - {x: 1812.8905, y: -189.5202}
+      - {x: 1812.8905, y: -191.51515}
+      - {x: 1812.8905, y: -189.5202}
+    - - {x: 1784.9999, y: -171.56566}
+      - {x: 1788.9843, y: -175.55556}
+      - {x: 1784.9999, y: -175.55556}
+      - {x: 1781.0155, y: -181.5404}
+      - {x: 1784.9999, y: -179.54546}
+    - - {x: 511.99216, y: 157.60101}
+      - {x: 446.24997, y: 71.818184}
+      - {x: 446.24997, y: -109.72222}
+      - {x: 523.94525, y: -165.58081}
+      - {x: 770.9765, y: -165.58081}
+      - {x: 790.8984, y: -159.59596}
+      - {x: 790.8984, y: 157.60101}
+    - - {x: 103.59374, y: 151.61617}
+      - {x: 39.843746, y: 67.828285}
+      - {x: 39.843746, y: -73.81313}
+      - {x: 119.53124, y: -159.59596}
+      - {x: 298.8281, y: -159.59596}
+      - {x: 368.55466, y: -109.72222}
+      - {x: 368.55466, y: 139.64647}
+      - {x: 310.78122, y: 151.61617}
+    - - {x: -235.07811, y: 143.63637}
+      - {x: -356.60153, y: 83.78788}
+      - {x: -356.60153, y: -75.80808}
+      - {x: -260.97653, y: -143.63637}
+      - {x: -113.55468, y: -143.63637}
+      - {x: -47.812496, y: -73.81313}
+      - {x: -47.812496, y: 57.853535}
+      - {x: -101.601555, y: 143.63637}
+    - - {x: 1332.7733, y: -131.66667}
+      - {x: 1328.789, y: -125.681816}
+      - {x: 1320.8202, y: -123.68687}
+      - {x: 1320.8202, y: -125.681816}
+      - {x: 1324.8046, y: -129.67172}
+      - {x: 1328.789, y: -129.67172}
+      - {x: 1332.7733, y: -133.66162}
+      - {x: 1340.7421, y: -133.66162}
+      - {x: 1344.7264, y: -129.67172}
+      - {x: 1342.7343, y: -131.66667}
+      - {x: 1332.7733, y: -133.66162}
+    - - {x: -647.4609, y: 127.676765}
+      - {x: -743.0859, y: 53.863636}
+      - {x: -743.0859, y: -79.79798}
+      - {x: -669.37494, y: -127.676765}
+      - {x: -539.88275, y: -127.676765}
+      - {x: -472.1484, y: -61.843433}
+      - {x: -472.1484, y: 75.80808}
+      - {x: -523.94525, y: 127.676765}
+    - - {x: -1145.5077, y: -67.828285}
+      - {x: -1125.5858, y: -119.69697}
+      - {x: -940.31244, y: -119.69697}
+      - {x: -890.50775, y: -97.752525}
+      - {x: -890.50775, y: 67.828285}
+      - {x: -894.4921, y: 103.73737}
+      - {x: -906.44525, y: 113.71212}
+      - {x: -1135.5468, y: 113.71212}
+      - {x: -1145.5077, y: 109.72222}
+    - - {x: -1464.2577, y: 105.73232}
+      - {x: -1543.9452, y: 65.833336}
+      - {x: -1543.9452, y: -77.80303}
+      - {x: -1537.9686, y: -93.76263}
+      - {x: -1466.2499, y: -107.72727}
+      - {x: -1330.7811, y: -107.72727}
+      - {x: -1310.8593, y: -95.757576}
+      - {x: -1310.8593, y: 51.868687}
+      - {x: -1326.7968, y: 105.73232}
+    - - {x: -1890.5858, y: 81.79293}
+      - {x: -1926.4452, y: 49.873737}
+      - {x: -1926.4452, y: -37.90404}
+      - {x: -1910.5077, y: -87.77778}
+      - {x: -1790.9764, y: -87.77778}
+      - {x: -1745.1561, y: -77.80303}
+      - {x: -1745.1561, y: 77.80303}
+      - {x: -1773.0468, y: 81.79293}
+    - - {x: 1587.7733, y: 67.828285}
+      - {x: 1581.7968, y: 73.81313}
+      - {x: 1583.789, y: 73.81313}
+      - {x: 1587.7733, y: 65.833336}
+    - - {x: 1593.7499, y: 91.76768}
+      - {x: 1591.7577, y: 91.76768}
+      - {x: 1593.7499, y: 87.77778}
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      boom-Sheet-Sheet-Sheet-export_5: -1870490938
+      boom-Sheet-Sheet-Sheet-export_8: -1136487945
+      boom-Sheet-Sheet-Sheet-export_2: -2080391442
+      boom-Sheet-Sheet-Sheet-export_1: 380805649
+      boom-Sheet-Sheet-Sheet-export_6: 491159715
+      boom-Sheet-Sheet-Sheet-export_0: -1045427843
+      boom-Sheet-Sheet-Sheet-export_9: -241326905
+      boom-Sheet-Sheet-Sheet-export_7: 882729107
+      boom-Sheet-Sheet-Sheet-export_4: 1451659506
+      boom-Sheet-Sheet-Sheet-export_3: -1771844767
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
